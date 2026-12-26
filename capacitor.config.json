@@ -1,0 +1,9 @@
+{
+  "appId": "com.peterkhaled.geologymission",
+  "appName": "بعثة الجيولوجي",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}

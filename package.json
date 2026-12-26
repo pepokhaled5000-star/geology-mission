@@ -1,0 +1,16 @@
+{
+  "name": "geology-mission-android",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Android wrapper for Ba'that Al-Geology interactive learning game",
+  "scripts": {
+    "build:android": "mkdir -p www && cp index.html www/index.html && cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "7.4.3",
+    "@capacitor/core": "7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "7.4.3"
+  }
+}
